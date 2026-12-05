@@ -50,10 +50,6 @@ docker compose up -d --build
 
 Corre en http://127.0.0.1:3100 y lee las variables de `.env`. El contenedor llega a la API de ZentrikaOS por `host.docker.internal:8100`. Los dos proyectos son independientes: cada uno tiene su propio Compose.
 
-Para el VPS de ZENTRIKA, consulta [docs/DEPLOYMENT-VPS.md](docs/DEPLOYMENT-VPS.md) y
-usa docker-compose.vps.yml. Ese despliegue consume la API de ZentrikaOS por una red Docker
-privada compartida y no crea una base de datos.
-
 ## Comprobaciones
 
 ```bash
